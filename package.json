@@ -1,0 +1,15 @@
+{
+  "name": "evaluation-2026",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "ex1": "tsx exercice_1.ts",
+    "ex2": "tsx exercice_2.ts",
+    "ex3": "tsx exercice_3.ts",
+    "ex4": "tsx exercice_4.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
